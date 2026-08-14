@@ -25,10 +25,10 @@ Starting with Meeting #4 in December 2025, the group unanimously voted to switch
 The rules are simple, and they're now baked directly into our club bylaws (otherwise known as the "PieLaws"):
 
 - Each voter is **encouraged to rank up to 3 of their favorite pies**, though only a first-choice vote is required.
-- A **winner** is declared the moment any single pie collects a majority — at least 50% — of all first-choice votes.
+- A **winner** is declared the moment any single pie collects a majority (at least 50%) of all first-choice votes.
 - If no pie has a majority, the remaining pie(s) with the **fewest first-choice votes are eliminated**. Every ballot that had an eliminated pie ranked first then has its vote redistributed to whichever pie is ranked next on that ballot.
 - This repeats, round after round, until one pie crosses the majority threshold.
-- If two or more pies are tied at any point — for elimination or for the win — we break the tie using **Total Support**: the sum of a pie's 1st, 2nd, and 3rd-choice votes across all ballots.
+- If two or more pies are tied at any point, either for elimination or for the win, and a tiebreaker is required, we break the tie using **Total Support**: the sum of a pie's 1st, 2nd, and 3rd-choice votes across all ballots.
 
 This is generally standard logic used in many real-world civic elections, but scaled down to decide something far more important: whose pie was best.
 
@@ -62,7 +62,7 @@ Without ranked-choice voting, Sweet Mexican Corn would have won outright in Roun
 
 # Why It's Worth the Extra Math
 
-Is this entire process overkill? Probably. But here are few reasons why I think ranked-choice voting has stuck around as a pie club tradition:
+Is this entire process overkill? Probably. But here are a few reasons why I think ranked-choice voting should stick around as a pie club tradition:
 
 - **The winner reflects broad support, not just a plurality.** A pie that's everyone's solid second choice can beat a pie that's a smaller group's obsession.
 - **It rewards making a crowd-pleasing pie** rather than just showing up with something polarizing that peels off a narrow slice of first-choice votes.

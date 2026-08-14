@@ -21,7 +21,9 @@ It's a fun, low-stakes way to follow the box office, but a decade of drafts also
 
 # Designing the Draft Rating Metric
 
-But how exactly *should* a draft choice be valued? An obvious first instinct is to just rank picks by ROI (total value earned divided by price paid). But raw ROI breaks down fast: a $1 speculative pick that earns $10M looks identical to a $50 blockbuster pick that earns $500M, even though the second pick required a much bigger, more confident bet and would have done more to help secure a league victory. I wanted a metric that judged a pick *in context* relative to what a film purchased at that price should reasonably be expected to earn rather than in a vacuum.
+But how exactly *should* a draft choice be valued? 
+
+An obvious first instinct is to just rank picks by ROI (total value earned divided by price paid). But raw ROI breaks down fast: a $1 speculative pick that earns $10M looks identical to a $50 blockbuster pick that earns $500M, even though the second pick required a much bigger, more confident bet and would have done more to help secure a league victory. I wanted a metric that judged a pick *in context* relative to what a film purchased at that price should reasonably be expected to earn rather than in a vacuum.
 
 That metric became **Draft Rating**, a 0–10 score built in a few layers:
 
